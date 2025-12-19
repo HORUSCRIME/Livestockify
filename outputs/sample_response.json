@@ -1,0 +1,71 @@
+{
+  "counts_over_time": [
+    {"time_sec": 0.0, "count": 12},
+    {"time_sec": 0.2, "count": 13},
+    {"time_sec": 0.4, "count": 12},
+    {"time_sec": 0.6, "count": 14},
+    {"time_sec": 0.8, "count": 13},
+    {"time_sec": 1.0, "count": 15},
+    {"time_sec": 1.2, "count": 14},
+    {"time_sec": 1.4, "count": 13},
+    {"time_sec": 1.6, "count": 16},
+    {"time_sec": 1.8, "count": 15}
+  ],
+  "tracks_sample": [
+    {
+      "track_id": 1,
+      "bbox": [120.5, 180.2, 220.8, 280.1],
+      "timestamp": 0.0,
+      "confidence": 0.87
+    },
+    {
+      "track_id": 2,
+      "bbox": [300.1, 150.7, 380.9, 240.3],
+      "timestamp": 0.0,
+      "confidence": 0.92
+    },
+    {
+      "track_id": 3,
+      "bbox": [450.2, 200.1, 530.8, 290.5],
+      "timestamp": 0.2,
+      "confidence": 0.78
+    },
+    {
+      "track_id": 1,
+      "bbox": [125.3, 185.1, 225.2, 285.7],
+      "timestamp": 0.2,
+      "confidence": 0.89
+    },
+    {
+      "track_id": 4,
+      "bbox": [200.7, 320.4, 290.1, 410.8],
+      "timestamp": 0.4,
+      "confidence": 0.83
+    }
+  ],
+  "weight_estimates": {
+    "unit": "relative_index",
+    "per_bird": {
+      "1": 0.0234,
+      "2": 0.0198,
+      "3": 0.0267,
+      "4": 0.0189,
+      "5": 0.0245,
+      "6": 0.0212,
+      "7": 0.0223,
+      "8": 0.0201,
+      "9": 0.0256,
+      "10": 0.0187,
+      "11": 0.0239,
+      "12": 0.0208
+    },
+    "aggregate": {
+      "mean": 0.0221,
+      "std": 0.0025,
+      "count": 12
+    }
+  },
+  "artifacts": {
+    "annotated_video": "outputs/annotated_video.mp4"
+  }
+}

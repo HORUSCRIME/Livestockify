@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Output videos (large files)
+outputs/*.mp4
+outputs/*.avi
+
+# Model files (large)
+models/*.h5
+models/*.pt
+models/*.onnx
+
+# Data files (large videos)
+data/*.mp4
+data/*.avi
+data/*.mov
